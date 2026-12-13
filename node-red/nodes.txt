@@ -1,0 +1,13 @@
+Additional Node-RED packages and platform:
+
+1. node-red
+   Version: 5.0.10
+   Purpose: Main platform used to run the project flows.
+
+2. node-red-dashboard
+   Version: 3.6.6
+   Purpose: Provides the interactive dashboard interface for monitoring room conditions and adjusting thresholds.
+
+3. node-red-node-serialport
+   Version: 2.0.3
+   Purpose: Enables serial communication between Arduino UNO and Node-RED.
