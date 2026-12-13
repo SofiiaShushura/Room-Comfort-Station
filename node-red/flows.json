@@ -1,0 +1,838 @@
+[
+    {
+        "id": "90652776f8d43674",
+        "type": "tab",
+        "label": "Поток 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "438f20151fdec82d",
+        "type": "ui_tab",
+        "name": "Live Monitoring",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "3504f7e83792ab97",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "1f88fbf781b934cc",
+        "type": "ui_tab",
+        "name": "Settings",
+        "icon": "dashboard",
+        "order": 3,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "95af998697db860f",
+        "type": "serial-port",
+        "name": "",
+        "serialport": "COM5",
+        "serialbaud": "9600",
+        "databits": 8,
+        "parity": "none",
+        "stopbits": 1,
+        "waitfor": "",
+        "dtr": "none",
+        "rts": "none",
+        "cts": "none",
+        "dsr": "none",
+        "newline": "\\n",
+        "bin": "false",
+        "out": "char",
+        "addchar": "",
+        "responsetimeout": 10000
+    },
+    {
+        "id": "a41bfbc3abfe4026",
+        "type": "ui_group",
+        "name": "Room Comfort",
+        "tab": "438f20151fdec82d",
+        "order": 2,
+        "disp": true,
+        "width": 12,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "7ac52523fcfb3dc1",
+        "type": "ui_group",
+        "name": "Threshold Settings",
+        "tab": "1f88fbf781b934cc",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "be723a8340a7380b",
+        "type": "ui_tab",
+        "name": "Statistics",
+        "icon": "dashboard",
+        "order": 2,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "2485dcd1bffbc858",
+        "type": "ui_group",
+        "name": "Room Statistics",
+        "tab": "be723a8340a7380b",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "c392d6b50d51349e",
+        "type": "serial in",
+        "z": "90652776f8d43674",
+        "name": "",
+        "serial": "95af998697db860f",
+        "x": 110,
+        "y": 400,
+        "wires": [
+            [
+                "04a4af52b8c9c53b",
+                "0e9bdd799d10a7c1"
+            ]
+        ]
+    },
+    {
+        "id": "8283a9125704b268",
+        "type": "debug",
+        "z": "90652776f8d43674",
+        "name": "debug 1",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 800,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "04a4af52b8c9c53b",
+        "type": "function",
+        "z": "90652776f8d43674",
+        "name": "function 1",
+        "func": "let data = String(msg.payload);\n\n// Extract values from Arduino message\nlet temp = data.match(/Temperature:\\s*(-?\\d+(?:\\.\\d+)?)/i);\nlet hum = data.match(/Humidity:\\s*(-?\\d+(?:\\.\\d+)?)/i);\n\nlet lightRaw = data.match(/Light raw:\\s*(\\d+)/i);\nlet brightness = data.match(/Brightness:\\s*(\\d+)/i);\n\nlet windowMatch = data.match(/Window sensor:\\s*(OPEN|CLOSED)/i);\n\nlet tempThreshold = data.match(/Temperature threshold:\\s*(\\d+)/i);\nlet humidityThreshold = data.match(/Humidity threshold:\\s*(\\d+)/i);\n\n\n// Convert values to numbers\nlet temperature = temp ? Number(temp[1]) : null;\nlet humidity = hum ? Number(hum[1]) : null;\n\nlet light = lightRaw ? Number(lightRaw[1]) : null;\nlet brightnessPercent = brightness ? Number(brightness[1]) : null;\n\nlet tempLimit = tempThreshold ? Number(tempThreshold[1]) : null;\nlet humidityLimit = humidityThreshold ? Number(humidityThreshold[1]) : null;\n\nlet windowStatus = windowMatch ? windowMatch[1].toUpperCase() : null;\n\n\n// Validate values\nif (temperature !== null && (temperature < -10 || temperature > 60)) temperature = null;\nif (humidity !== null && (humidity < 0 || humidity > 100)) humidity = null;\n\nif (light !== null && (light < 0 || light > 1023)) light = null;\nif (brightnessPercent !== null && (brightnessPercent < 0 || brightnessPercent > 100)) brightnessPercent = null;\n\nif (tempLimit !== null && (tempLimit < 15 || tempLimit > 25)) tempLimit = null;\nif (humidityLimit !== null && (humidityLimit < 30 || humidityLimit > 80)) humidityLimit = null;\n\n\n// Save thresholds\nif (tempLimit !== null) {\n    flow.set(\"temperatureThreshold\", tempLimit);\n}\n\nif (humidityLimit !== null) {\n    flow.set(\"humidityThreshold\", humidityLimit);\n}\n\n\n// Check room conditions\nlet status = null;\n\nif (temperature !== null && humidity !== null &&\n    tempLimit !== null && humidityLimit !== null) {\n\n    let condition = [];\n\n    if (temperature < 18) {\n        condition.push(\"Temperature too low\");\n    } else if (temperature > tempLimit) {\n        condition.push(\"Temperature too high\");\n    }\n\n    if (humidity < 30) {\n        condition.push(\"Humidity too low\");\n    } else if (humidity > humidityLimit) {\n        condition.push(\"Humidity too high\");\n    }\n\n    status = condition.length > 0\n        ? condition.join(\" | \")\n        : \"Room conditions are OK\";\n}\n\n\n// Send available data to Dashboard\nlet outputs = [\n    temperature !== null ? { payload: temperature } : null,\n    humidity !== null ? { payload: humidity } : null,\n    light !== null ? { payload: light } : null,\n    windowStatus !== null ? { payload: windowStatus } : null,\n    status !== null ? { payload: status } : null,\n    tempLimit !== null ? { payload: tempLimit } : null,\n    humidityLimit !== null ? { payload: humidityLimit } : null,\n    brightnessPercent !== null ? { payload: brightnessPercent } : null\n];\n\nif (outputs.every(output => output === null)) {\n    return null;\n}\n\nreturn outputs;",
+        "outputs": 8,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 400,
+        "wires": [
+            [
+                "bbcf140459bafa66",
+                "5a12f62ea2c66357",
+                "8283a9125704b268",
+                "79e713e83547a57b"
+            ],
+            [
+                "0475384d740572fa"
+            ],
+            [
+                "36f522e3d7747c96"
+            ],
+            [
+                "fcfef67680503911"
+            ],
+            [
+                "d0e728511e458c2a"
+            ],
+            [
+                "ec5ed47a4893bd89",
+                "354f32704fd1a9e2"
+            ],
+            [
+                "17697c3677bc91f6",
+                "57fc4e0ba6f2fa9a"
+            ],
+            [
+                "0bb7228d9e758247"
+            ]
+        ]
+    },
+    {
+        "id": "bbcf140459bafa66",
+        "type": "ui_gauge",
+        "z": "90652776f8d43674",
+        "name": "",
+        "group": "a41bfbc3abfe4026",
+        "order": 2,
+        "width": 6,
+        "height": 4,
+        "gtype": "gage",
+        "title": "Temperature",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "50",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 570,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "0475384d740572fa",
+        "type": "ui_gauge",
+        "z": "90652776f8d43674",
+        "name": "",
+        "group": "a41bfbc3abfe4026",
+        "order": 3,
+        "width": 6,
+        "height": 4,
+        "gtype": "gage",
+        "title": "Humidity",
+        "label": "%",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 560,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "36f522e3d7747c96",
+        "type": "ui_gauge",
+        "z": "90652776f8d43674",
+        "name": "",
+        "group": "a41bfbc3abfe4026",
+        "order": 4,
+        "width": 6,
+        "height": 4,
+        "gtype": "gage",
+        "title": "Light",
+        "label": "lux",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "1023",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 550,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "fcfef67680503911",
+        "type": "ui_text",
+        "z": "90652776f8d43674",
+        "group": "a41bfbc3abfe4026",
+        "order": 6,
+        "width": 6,
+        "height": 1,
+        "name": "",
+        "label": "Window Status",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 580,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "eea308002f1c4c1d",
+        "type": "ui_slider",
+        "z": "90652776f8d43674",
+        "name": "",
+        "label": "Temperature Threshold",
+        "tooltip": "",
+        "group": "7ac52523fcfb3dc1",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "all",
+        "topic": "topic",
+        "topicType": "msg",
+        "min": "\t15",
+        "max": "30",
+        "step": 1,
+        "className": "",
+        "x": 270,
+        "y": 500,
+        "wires": [
+            [
+                "ec5ed47a4893bd89",
+                "354f32704fd1a9e2"
+            ]
+        ]
+    },
+    {
+        "id": "354f32704fd1a9e2",
+        "type": "ui_text",
+        "z": "90652776f8d43674",
+        "group": "7ac52523fcfb3dc1",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Current temperature threshold",
+        "format": "{{msg.payload}} °C",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 630,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "ec5ed47a4893bd89",
+        "type": "function",
+        "z": "90652776f8d43674",
+        "name": "Send Temperature Threshold",
+        "func": "// Надсилаємо тільки якщо значення змінилося\nvar last = context.get(\"lastTemp\") || null;\nvar current = Number(msg.payload);\n\nif (last === current) {\n    return null; // нічого не відправляємо\n}\n\ncontext.set(\"lastTemp\", current);\nmsg.payload = \"T:\" + current + \"\\n\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 540,
+        "wires": [
+            [
+                "b8c87511deeefa3f",
+                "370fccb76ca5fe7d"
+            ]
+        ]
+    },
+    {
+        "id": "370fccb76ca5fe7d",
+        "type": "serial out",
+        "z": "90652776f8d43674",
+        "name": "",
+        "serial": "95af998697db860f",
+        "x": 950,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "aa27d0a73ba164f8",
+        "type": "ui_slider",
+        "z": "90652776f8d43674",
+        "name": "",
+        "label": "Humidity Threshold",
+        "tooltip": "",
+        "group": "7ac52523fcfb3dc1",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "all",
+        "topic": "topic",
+        "topicType": "msg",
+        "min": "30",
+        "max": "80",
+        "step": 1,
+        "className": "",
+        "x": 270,
+        "y": 560,
+        "wires": [
+            [
+                "17697c3677bc91f6",
+                "57fc4e0ba6f2fa9a"
+            ]
+        ]
+    },
+    {
+        "id": "17697c3677bc91f6",
+        "type": "function",
+        "z": "90652776f8d43674",
+        "name": "Send Humidity Threshold",
+        "func": "var last = context.get(\"lastHum\") || null;\nvar current = Number(msg.payload);\n\nif (last === current) {\n    return null;\n}\n\ncontext.set(\"lastHum\", current);\nmsg.payload = \"H:\" + current + \"\\n\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 610,
+        "y": 600,
+        "wires": [
+            [
+                "b8c87511deeefa3f",
+                "370fccb76ca5fe7d"
+            ]
+        ]
+    },
+    {
+        "id": "57fc4e0ba6f2fa9a",
+        "type": "ui_text",
+        "z": "90652776f8d43674",
+        "group": "7ac52523fcfb3dc1",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Current humidity threshold",
+        "format": "{{msg.payload}} %",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 620,
+        "y": 660,
+        "wires": []
+    },
+    {
+        "id": "875cc9f64710c318",
+        "type": "ui_text",
+        "z": "90652776f8d43674",
+        "group": "2485dcd1bffbc858",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Average Temperature",
+        "format": "{{msg.payload}} °C",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 1420,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "82f85fa8ba00a61b",
+        "type": "ui_text",
+        "z": "90652776f8d43674",
+        "group": "2485dcd1bffbc858",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Maximum Temperature",
+        "format": "{{msg.payload}} °C",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 1420,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "5a12f62ea2c66357",
+        "type": "function",
+        "z": "90652776f8d43674",
+        "name": "Calculate Temperature Statistics",
+        "func": "// Reset all statistics\nif (msg.payload === \"reset\" || msg.reset === \"reset\") {\n    context.set(\"sum\", 0);\n    context.set(\"count\", 0);\n    context.set(\"max\", null);\n    context.set(\"previousTemp\", null);\n    context.set(\"previousAbove\", false);\n    context.set(\"thresholdEvents\", 0);\n\n    return [\n        { payload: \"—\" },\n        { payload: \"—\" },\n        { payload: \"—\" },\n        { payload: \"0\" }\n    ];\n}\n\n// Get current temperature\nlet temperature = Number(msg.payload);\n\nif (!Number.isFinite(temperature)) {\n    return null;\n}\n\n// Calculate Average and Maximum\nlet sum = context.get(\"sum\") || 0;\nlet count = context.get(\"count\") || 0;\nlet max = context.get(\"max\");\n\nsum += temperature;\ncount++;\n\nif (max === null || max === undefined || temperature > max) {\n    max = temperature;\n}\n\ncontext.set(\"sum\", sum);\ncontext.set(\"count\", count);\ncontext.set(\"max\", max);\n\n// Calculate Temperature Trend\nlet previousTemp = context.get(\"previousTemp\");\nlet trend = \"Stable →\";\n\nif (previousTemp !== null && previousTemp !== undefined) {\n    let difference = temperature - previousTemp;\n\n    if (difference > 0.2) {\n        trend = \"Rising ↗\";\n    } else if (difference < -0.2) {\n        trend = \"Falling ↘\";\n    }\n}\n\ncontext.set(\"previousTemp\", temperature);\n\n// Calculate Threshold Events\nlet threshold = flow.get(\"temperatureThreshold\");\nlet thresholdEvents = context.get(\"thresholdEvents\") || 0;\n\nif (threshold !== undefined) {\n    let above = temperature > threshold;\n    let previousAbove = context.get(\"previousAbove\");\n\n    if (previousAbove === false && above === true) {\n        thresholdEvents++;\n    }\n\n    context.set(\"previousAbove\", above);\n}\n\ncontext.set(\"thresholdEvents\", thresholdEvents);\n\n// Return all four statistics\nreturn [\n    { payload: (sum / count).toFixed(1) },\n    { payload: max.toFixed(1) },\n    { payload: trend },\n    { payload: thresholdEvents }\n];",
+        "outputs": 4,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1070,
+        "y": 360,
+        "wires": [
+            [
+                "875cc9f64710c318"
+            ],
+            [
+                "82f85fa8ba00a61b"
+            ],
+            [
+                "8f0b3063d58d6aee"
+            ],
+            [
+                "5db1efeecb419050"
+            ]
+        ]
+    },
+    {
+        "id": "cf7b479ba593af31",
+        "type": "ui_button",
+        "z": "90652776f8d43674",
+        "name": "",
+        "group": "2485dcd1bffbc858",
+        "order": 5,
+        "width": 6,
+        "height": 1,
+        "passthru": false,
+        "label": "Reset Statistics",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "reset",
+        "payloadType": "str",
+        "topic": "reset",
+        "topicType": "msg",
+        "x": 1040,
+        "y": 280,
+        "wires": [
+            [
+                "5a12f62ea2c66357"
+            ]
+        ]
+    },
+    {
+        "id": "79e713e83547a57b",
+        "type": "ui_chart",
+        "z": "90652776f8d43674",
+        "name": "",
+        "group": "2485dcd1bffbc858",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "label": "Temperature History",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "40",
+        "removeOlder": "5",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 600,
+        "y": 200,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "0e9bdd799d10a7c1",
+        "type": "debug",
+        "z": "90652776f8d43674",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 320,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "b8c87511deeefa3f",
+        "type": "debug",
+        "z": "90652776f8d43674",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 960,
+        "y": 540,
+        "wires": []
+    },
+    {
+        "id": "34e177f1ba128261",
+        "type": "ui_template",
+        "z": "90652776f8d43674",
+        "group": "a41bfbc3abfe4026",
+        "name": "Room Comfort Header",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "format": "<div class=\"room-header\">\n    <div class=\"room-icon\">🏠</div>\n\n    <div class=\"room-title\">\n        <h1>Room Comfort Station</h1>\n        <p>Smart room environment monitoring system</p>\n    </div>\n\n    <div class=\"room-badge\">● LIVE MONITORING</div>\n</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 260,
+        "y": 700,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "1449d81520424838",
+        "type": "ui_template",
+        "z": "90652776f8d43674",
+        "group": "",
+        "name": "",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "format": "<style>\n    /* =================================\n   1. GENERAL DASHBOARD STYLING\n================================= */\n\n    body,\n    .nr-dashboard-theme md-content {\n        background-color: #EAE5DC !important;\n        font-family: Arial, sans-serif;\n    }\n\n    /* =================================\n   2. HEADER\n================================= */\n\n    .room-header {\n        background: linear-gradient(135deg, #D8CBB9, #B9A995);\n        color: #45433F;\n        padding: 26px;\n        border-radius: 16px;\n        display: flex;\n        align-items: center;\n        gap: 18px;\n        box-shadow: 0 4px 14px rgba(70, 60, 45, 0.10);\n    }\n\n    .room-icon {\n        font-size: 42px;\n    }\n\n    .room-title h1 {\n        margin: 0;\n        font-size: 27px;\n        font-weight: 600;\n        color: #45433F;\n        background: transparent !important;\n    }\n\n    .room-title p {\n        margin: 7px 0 0;\n        font-size: 14px;\n        color: #62594F;\n        background: transparent !important;\n    }\n\n    .room-badge {\n        margin-left: auto;\n        background: #F7F5F0;\n        color: #766653;\n        padding: 10px 16px;\n        border-radius: 20px;\n        font-size: 12px;\n        font-weight: bold;\n        white-space: nowrap;\n    }\n\n    /* =================================\n   3. DASHBOARD CARDS\n================================= */\n\n    .nr-dashboard-theme md-card {\n        background-color: #F7F5F0 !important;\n        border-radius: 14px !important;\n        box-shadow: 0 3px 12px rgba(70, 60, 45, 0.07) !important;\n    }\n\n    .nr-dashboard-theme md-card md-card-title,\n    .nr-dashboard-theme md-card md-card-title span {\n        color: #766653 !important;\n    }\n\n    .nr-dashboard-theme .nr-dashboard-cardtitle {\n        color: #766653 !important;\n    }\n\n    /* =================================\n   4. NAVIGATION BAR\n================================= */\n\n    .nr-dashboard-theme md-toolbar {\n        background-color: #B9A995 !important;\n    }\n\n    .nr-dashboard-theme md-toolbar,\n    .nr-dashboard-theme md-toolbar .md-toolbar-tools,\n    .nr-dashboard-theme md-toolbar .md-button {\n        color: #45433F !important;\n    }\n\n    /* =================================\n   5. BUTTONS\n================================= */\n\n    .nr-dashboard-theme md-card .md-button {\n        background-color: #B9A995 !important;\n        color: #45433F !important;\n        border-radius: 12px !important;\n        box-shadow: 0 3px 8px rgba(70, 60, 45, 0.12) !important;\n    }\n\n    .nr-dashboard-theme md-card .md-button:hover {\n        background-color: #A99A85 !important;\n    }\n\n    /* =================================\n   6. SLIDERS\n================================= */\n\n    .nr-dashboard-theme md-slider .md-thumb:after {\n        background-color: #A99A85 !important;\n        border-color: #A99A85 !important;\n    }\n\n    .nr-dashboard-theme md-slider .md-track-fill {\n        background-color: #B9A995 !important;\n    }\n\n    .nr-dashboard-theme md-slider .md-track {\n        background-color: #D8CBB9 !important;\n    }\n\n    .nr-dashboard-theme md-slider .md-thumb.md-focus:after {\n        background-color: #8F806D !important;\n    }\n\n    /* =================================\n   7. SIDE NAVIGATION\n================================= */\n\n    body.nr-dashboard-theme md-sidenav,\n    body.nr-dashboard-theme md-sidenav * {\n        color: #45433F !important;\n    }\n\n    body.nr-dashboard-theme md-sidenav md-icon {\n        color: #A99A85 !important;\n    }\n\n    /* =================================\n   8. RESPONSIVE HEADER\n================================= */\n\n    @media screen and (max-width: 600px) {\n        .room-header {\n            flex-wrap: wrap;\n            padding: 18px;\n        }\n\n        .room-title h1 {\n            font-size: 21px;\n        }\n\n        .room-badge {\n            margin-left: 0;\n        }\n    }\n</style>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "global",
+        "className": "",
+        "x": 260,
+        "y": 760,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8f0b3063d58d6aee",
+        "type": "ui_text",
+        "z": "90652776f8d43674",
+        "group": "2485dcd1bffbc858",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Temperature Trend",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 1410,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "5db1efeecb419050",
+        "type": "ui_text",
+        "z": "90652776f8d43674",
+        "group": "2485dcd1bffbc858",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Threshold Events",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 1410,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "d0e728511e458c2a",
+        "type": "ui_text",
+        "z": "90652776f8d43674",
+        "group": "a41bfbc3abfe4026",
+        "order": 7,
+        "width": 6,
+        "height": 1,
+        "name": "",
+        "label": "Room Status",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 570,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "0bb7228d9e758247",
+        "type": "ui_gauge",
+        "z": "90652776f8d43674",
+        "name": "",
+        "group": "a41bfbc3abfe4026",
+        "order": 5,
+        "width": 6,
+        "height": 4,
+        "gtype": "gage",
+        "title": "Brightness (%)",
+        "label": "%",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 580,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "d2b68991906bc30f",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6",
+            "node-red-node-serialport": "2.0.3"
+        }
+    }
+]
