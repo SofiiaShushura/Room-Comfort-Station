@@ -1,80 +1,84 @@
-Room Comfort Station
+# Room Comfort Station
 
 An Arduino and Node-RED based room comfort monitoring system.
 
-1. Project Overview
+## 1. Project Overview
 
 Room Comfort Station is a smart monitoring system designed to monitor indoor environmental conditions and provide information about room comfort.
 
-The system uses an Arduino UNO and various sensors to collect environmental data. Node-RED is used to visualize the collected information through a dashboard, allowing users to monitor conditions and interact with the system.
+The system uses an Arduino UNO and three different sensors to collect environmental data: temperature, humidity, light intensity, and window status.
 
-The main goal is to create a simple and user-friendly solution for monitoring room temperature, humidity, and window status.
+Node-RED processes the collected data and displays it through an interactive dashboard. Users can monitor room conditions, adjust environmental thresholds, and view real-time statistics.
 
-2. Project Level
+The main goal is to create a simple and user-friendly solution for monitoring indoor environmental conditions.
 
-Target level: Tier 2**
+## 2. Project Level
 
-The project aims to meet the Tier 2 requirements by including:
-- At least three input components.
+**Target level: Tier 2**
+
+The project includes the following features:
+
+- Three different input components.
 - Two-way communication between Arduino and Node-RED.
-- Adjustable thresholds through the dashboard.
-- Real-time statistics.
+- Adjustable temperature and humidity thresholds.
+- Real-time statistics and historical data.
 - Multiple dashboard tabs.
-- Custom HTML/CSS elements.
+- Custom HTML and CSS dashboard design.
+- RGB LED feedback based on room conditions.
 
-*Final implementation will be documented as development progresses.*
-
-3. Hardware Components
+## 3. Hardware Components
 
 | Component | Purpose |
 |---|---|
 | Arduino UNO | Main microcontroller |
 | DHT11 Sensor | Measures temperature and humidity |
-| Tilt Switch | Detects the position of the window |
+| Photoresistor | Measures light intensity |
+| Tilt Switch | Detects window position |
+| RGB LED | Provides visual feedback about room conditions |
 | Breadboard | Connects electronic components |
 | Jumper Wires | Connects components |
 
-Additional components will be documented if used.
-
-4. Main Features
-
-The planned features include:
+## 4. Main Features
 
 - Real-time temperature monitoring.
 - Real-time humidity monitoring.
+- Light intensity monitoring.
 - Window position detection.
+- RGB LED indicating room conditions.
 - Interactive Node-RED dashboard.
-- Adjustable environmental thresholds.
-- Statistics and historical data.
-- Dashboard controls for interacting with Arduino.
+- Adjustable temperature and humidity thresholds.
+- Two-way communication between Arduino and Node-RED.
+- Historical temperature chart.
+- Real-time statistics.
 
-5. Real-Time Statistics
+## 5. Real-Time Statistics
 
-The system aims to calculate and display useful statistics, including:
+The Statistics dashboard provides information about room conditions, including:
 
 - Average temperature.
-- Average humidity.
-- Minimum and maximum recorded values.
-- Number of detected window state changes.
+- Maximum temperature.
+- Temperature trend.
+- Number of threshold events.
+- Reset Statistics functionality.
 
-These statistics will help users understand changes in indoor environmental conditions over time.
+These statistics help users understand changes in indoor environmental conditions over time.
 
-6. Software and Tools
+## 6. Software and Tools
 
 The project uses the following software:
 
-- Arduino IDE – programming the Arduino UNO.
-- Node-RED – processing data and creating the dashboard.
-- Node-RED Dashboard – displaying information and controls.
-- GitHub – version control and project documentation.
+- **Arduino IDE** – programming the Arduino UNO.
+- **Node-RED** – processing sensor data and controlling the system.
+- **Node-RED Dashboard** – displaying information and interactive controls.
+- **GitHub** – version control and project documentation.
 
-7. Project Structure
+## 7. Project Structure
 
 ```text
 Room-Comfort-Station/
 │
 ├── arduino/
-│   └── room_comfort_station.ino
+│   └── RoomComfortStation.ino
 │
 ├── node-red/
 │   ├── flows.json
@@ -88,43 +92,49 @@ Room-Comfort-Station/
 └── README.md
 ```
 
-8. Installation and Setup
+## 8. Installation and Setup
 
-Requirements
+### Requirements
 
 - Arduino IDE installed.
 - Node.js and Node-RED installed.
 - Arduino UNO connected via USB.
-- Required Arduino libraries.
-- Required Node-RED nodes.
+- DHT sensor library installed in Arduino IDE.
+- Required Node-RED dashboard nodes installed.
 
-Setup Instructions
+### Setup Instructions
 
 1. Download or clone this repository.
 2. Open the Arduino sketch from the `arduino` folder.
-3. Install the required libraries.
-4. Select the correct Arduino board and COM port.
-5. Upload the sketch to the Arduino UNO.
+3. Install the required Arduino library.
+4. Select the Arduino UNO board and the correct COM port.
+5. Upload the sketch to the Arduino.
 6. Import `flows.json` into Node-RED.
 7. Install the required additional Node-RED nodes.
-8. Deploy the flow and open the dashboard.
+8. Configure the serial connection to match the Arduino COM port.
+9. Deploy the flow and open the dashboard.
 
-*Specific library names, node names and configuration details will be added after implementation.*
+## 9. Development Process and Reflection
 
-9. Development Process and Reflection
+Room Comfort Station was developed as a semester project for the Computer Toolkit course.
 
-This section will document the development process, including:
+During development, the project evolved from a basic sensor monitoring system into an interactive room comfort monitoring solution.
 
-- Initial project planning.
-- Planned features compared to the final implementation.
-- Main technical challenges and their solutions.
-- What could be improved in the future.
-- Sources and tools used during development.
+The main implementation challenges included:
 
-This section will be completed after the project implementation.
+- Connecting and configuring multiple sensors.
+- Reading and processing serial data.
+- Implementing two-way communication between Arduino and Node-RED.
+- Creating adjustable thresholds.
+- Connecting dashboard controls to the Arduino.
+- Designing a custom dashboard using HTML and CSS.
+
+The project helped develop practical skills in Arduino programming, sensor integration, serial communication, Node-RED, dashboard design, and version control.
+
+Future improvements could include additional environmental sensors, more detailed statistics, and improved data visualization.
 
 ---
 
-Project:Room Comfort Station  
-Platform: Arduino UNO + Node-RED  
-Project Level: Target Tier 2
+**Project:** Room Comfort Station  
+**Platform:** Arduino UNO + Node-RED  
+**Project Level:** Tier 2
